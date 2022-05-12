@@ -1,1 +1,3 @@
-Welcome to the 2022-SAMMaru-Algorithm wiki!
+### 안녕하세요!    
+2022년 샘마루 알고리즘을 공부하는 레파지토리입니다. :open_hands:   
+다 같이 열심히 공부해 보아요!   
